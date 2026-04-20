@@ -14,6 +14,7 @@ def callback(channel):
 GPIO.add_event_detect(channel, GPIO.BOTH, bouncetime=300)
 GPIO.add_event_callback(channel, callback)
 
+print("Soil moisture sensor is running...")
 while True:
     time.sleep(1)
 
